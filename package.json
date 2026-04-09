@@ -47,9 +47,9 @@
     "performance-test": "node scripts/test-optimization.js"
   },
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.816.0",
-    "@aws-sdk/client-transcribe": "^3.816.0",
-    "@aws-sdk/s3-request-presigner": "^3.816.0",
+    "@aws-sdk/client-s3": "^3.1027.0",
+    "@aws-sdk/client-transcribe": "^3.1027.0",
+    "@aws-sdk/s3-request-presigner": "^3.1027.0",
     "@upstash/qstash": "^2.8.1",
     "@upstash/redis": "^1.35.0",
     "@vapi-ai/server-sdk": "^0.8.1",
